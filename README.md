@@ -1,7 +1,7 @@
-<h1 align="center">Hi there, I'm what seems to be Clara.</h1>
+<h1 align="center">Hi there, I'm what it seems to be $\mathbb{C} \ell \alpha \mathbb{R} \alpha$.</h1>
 
 <h3 align="center">
-  Mathematics student interested in Algebraic Geometry, Differential Geometry, Abstract Algebra and Topology.
+  According to society I'm a Mathematics student interested in Algebraic Geometry, Differential Geometry, Abstract Algebra and Topology.
 </h3>
 
 <p align="center">
