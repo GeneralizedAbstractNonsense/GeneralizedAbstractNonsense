@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Clara</h1>
+<h1 align="center">Hi there, I'm what seems to be Clara.</h1>
 
 <h3 align="center">
   Mathematics student interested in Algebraic Geometry, Differential Geometry, Abstract Algebra and Topology.
