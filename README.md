@@ -11,11 +11,9 @@
 ---
 
 ## About Me
+I'm not a professional developer, though I've had a soft spot for computers since I was a child, which gave me the chance to learn a lot from indian YouTubers. I set up this GitHub profile in order to experiment with what it seems to be the new high-level programming language and gradually learn how to design good software using these tools. Whether we like it or not, we've reached a point in history where we simply cannot ignore them anymore; using them in coding makes me more and more convinced that this is the future of it. 
 
-I'm not a professional developer, though I've had a soft spot for computers since I was a child, so I had the opportunity to learn a lot from indian youtubers. I opened this GitHub profile to experiment with what seems to be a modern high-level programming languages and gradually learn how to design a good software with those tools. 
-Wanting it or not, we have reached a point of history in which we just can't ignore them anymore and using them I'm convincing myself more and more that this will be the future of coding.
-
-Right now, I mostly maintain personal utility projects, so nothing earth-shattering, built using **GitHub Codespaces** and the free tier of **GitHub Copilot**.
+Right now, I mostly maintain personal utility projects built using GitHub Codespaces and the free tier of GitHub Copilot.
 
 ## Projects & Current Status
 
